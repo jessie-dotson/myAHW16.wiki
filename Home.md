@@ -25,6 +25,9 @@ If you're primarily using python and want to call R...
 
 ## Beaker
 [http://beakernotebook.com/](http://beakernotebook.com/) 
+Beaker is a notebook system which permits code blocks to be written in one of 17 different languages.  (Including python, R, Julia, SQL, ...)  
+
+Tricky bit...  Getting beaker pointed to your language packages.  An example beaker.pref.json file is here. 
 
 
 ## Brief aside
