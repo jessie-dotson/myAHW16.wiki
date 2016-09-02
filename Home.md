@@ -25,6 +25,8 @@ If you're primarily using python and want to call R...
 (assuming you already have R...)
 * install ryp2
 
+A trivial jupyter notebook demonstrating this can be found [here](https://github.com/jessie-dotson/myAHW16/blob/master/Calling%20R%20from%20python.ipynb).
+
 good reference: [R-bloggers post](https://www.r-bloggers.com/pipelining-r-and-python-in-notebooks/)
 
 ## Beaker
