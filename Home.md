@@ -33,7 +33,7 @@ A toy jupyter notebook demonstrating this can be found [here](https://github.com
 
 good references: 
 * rpy2 [home](http://rpy2.bitbucket.org/)
-* [R-bloggers post](https://www.r-bloggers.com/pipelining-r-and-python-in-notebooks/)
+* Another R-bloggers [post](https://www.r-bloggers.com/pipelining-r-and-python-in-notebooks/)
 
 ## Beaker
 [http://beakernotebook.com/](http://beakernotebook.com/) 
