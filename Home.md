@@ -3,11 +3,7 @@
 ## R 
 If you're primarily working in R, and want to call a python package...
 (assuming you already have python)
-* install praw (pip install praw)
 * install rPython (using favorite R package manager.  Rstudio's interface rocks.  just sayin...)
-
-Python script needs to have:
-      `import praw`
 
 R code needs to 
       `require(rPython)`
@@ -21,7 +17,10 @@ good reference:  [R-bloggers post](https://www.r-bloggers.com/calling-python-fro
 
 ## Python
 If you're primarily using python and want to call R...
+(assuming you already have R...)
+* install ryp2
 
+good reference: [R-bloggers post](https://www.r-bloggers.com/pipelining-r-and-python-in-notebooks/)
 
 ## Beaker
 [http://beakernotebook.com/](http://beakernotebook.com/) 
