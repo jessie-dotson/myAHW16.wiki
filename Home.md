@@ -7,13 +7,13 @@ If you're primarily working in R, and want to call a python package...
 * install rPython (using favorite R package manager.  I like Rstudio's interface...)
 
 Python script needs to have:
-    import praw
+      import praw
 
 R code needs to 
-    require(rPython)
+      require(rPython)
 
 And then can call python script:
-    python.load("hello.py")
+      python.load("hello.py")
 
 Tricky bit...  Getting R pointed at your favorite incarnation of python
 
