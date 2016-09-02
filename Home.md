@@ -45,7 +45,7 @@ Just starting with this one, but the key piece of code to pick up a variable fro
 
 Tricky bit...  Getting beaker pointed to your language packages.  An example beaker.pref.json file is [here](https://github.com/jessie-dotson/myAHW16/blob/master/beaker.pref.json).  (This file tends to reside in ~/.beaker/v1/config/ ) As a relative newcomer, there's a lot less useful info about getting beaker to work on the web. As an additional complication, the R channel of anaconda doesn't have a cairo package for MacOS (required to run R in beaker), so had to point to an install from CRAN.
 
-[Here's](https://github.com/jessie-dotson/myAHW16/blob/master/firstbeaker.bkr) a toy beaker notebook example with both python and R code blocks.  (this file doesn't render usefully from git hub, so here's a screen shot...)
+[Here's](https://github.com/jessie-dotson/myAHW16/blob/master/firstbeaker.bkr) a toy beaker notebook example with both python and R code blocks.  (this file doesn't render usefully from git hub, so here's a ![screen shot](https://github.com/jessie-dotson/myAHW16/blob/master/beakershot.tiff)...)
 
 
 ## Brief aside
