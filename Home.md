@@ -17,7 +17,7 @@ You now can get results from the script:
 
 A toy jupyter notebook demonstrating this can be found [here](https://github.com/jessie-dotson/myAHW16/blob/master/Calling%20python%20from%20R.ipynb).  (Scroll to the bottom of this wiki for a lead on how to get an Rkernel up and running in jupyter notebooks.)
 
-good reference:  [R-bloggers post](https://www.r-bloggers.com/calling-python-from-r-with-rpython/)
+good reference:  This [post](https://www.r-bloggers.com/calling-python-from-r-with-rpython/) on R-Bloggers
 
 ## From Python
 If you're primarily using python and want to call R...
