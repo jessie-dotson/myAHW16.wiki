@@ -39,7 +39,7 @@ good references:
 [http://beakernotebook.com/](http://beakernotebook.com/) 
 Beaker is the dark horse...  It's a notebook system which permits code blocks to be written in one of 17 different languages.  (Including python, R, Julia, SQL, ...)  
 
-Just starting with this one, but the key piece of code to pick up a variable from else where is `beaker::get('varname')`
+Still learning my way around this one, but the key piece of code to pick up a variable from else where is `beaker::get('varname')`
 
 Tricky bit...  Getting beaker pointed to your language packages.  An example beaker.pref.json file is [here](https://github.com/jessie-dotson/myAHW16/blob/master/beaker.pref.json).  (This file tends to reside in ~/.beaker/v1/config/ ) As a relative newcomer, there's a lot less useful info about getting beaker to work on the web. As an additional complication, the R channel of anaconda doesn't have a cairo package for MacOS (required to run R in beaker), so had to point to an install from CRAN.
 
