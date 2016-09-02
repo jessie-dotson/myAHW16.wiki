@@ -25,7 +25,9 @@ If you're primarily using python and want to call R...
 (assuming you already have R...)  First install ryp2.
 
 Prior to calling any R you'll need: `%load_ext rpy2.ipython`
+
 Don't forget to load any R packages you might need:  `%R require(ggplot2)`
+
 Variables can be passed from python to R, and then used in the R code -- and results passed back (of course).  If python code defines x,y, and we want python to have access to the eventual value of an R variable myoutput -- start up the block of R code with a statement like `%%R -i x,y -o myoutput`
 
 A toy jupyter notebook demonstrating this can be found [here](https://github.com/jessie-dotson/myAHW16/blob/master/Calling%20R%20from%20python.ipynb).
