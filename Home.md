@@ -32,7 +32,9 @@ Variables can be passed from python to R, and then used in the R code -- and res
 
 A toy jupyter notebook demonstrating this can be found [here](https://github.com/jessie-dotson/myAHW16/blob/master/Calling%20R%20from%20python.ipynb).
 
-good reference: [R-bloggers post](https://www.r-bloggers.com/pipelining-r-and-python-in-notebooks/)
+good references: 
+* rpy2 [home](http://rpy2.bitbucket.org/)
+* [R-bloggers post](https://www.r-bloggers.com/pipelining-r-and-python-in-notebooks/)
 
 ## Beaker
 [http://beakernotebook.com/](http://beakernotebook.com/) 
