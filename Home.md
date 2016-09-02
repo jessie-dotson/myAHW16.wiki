@@ -1,4 +1,5 @@
-### Mixing R and Python
+# Mixing R and Python
+The web is lousy with blog posts debating if real data scientists should use R or Python...  They're totally missing the point.  The win is to be able to use both **and** to be able to mix 'em together!  Below are some pointers on how to get started combining R and Python...
 
 ## From R 
 If you're primarily working in R, and want to call a python package...
