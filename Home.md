@@ -17,7 +17,7 @@ You now can get results from the script:
 
 A toy jupyter notebook demonstrating this can be found [here](https://github.com/jessie-dotson/myAHW16/blob/master/Calling%20python%20from%20R.ipynb).  (Scroll to the bottom of this wiki for a lead on how to get an Rkernel up and running in jupyter notebooks.)
 
-If you want to use RStudio (which is awesome) instead of jupyter notebooks, [here](https://github.com/jessie-dotson/myAHW16/blob/master/PythonFromRdemo.Rmd) is an R markdown file which runs the same code.  The html output of the R markdown is here.  (Quick plug...  the html output from R markdown is awesome for passing info to folks who don't code.  :)
+If you want to use RStudio (which is awesome) instead of jupyter notebooks, [here](https://github.com/jessie-dotson/myAHW16/blob/master/PythonFromRdemo.Rmd) is an R markdown file which runs the same code.  The html output of the R markdown is [here](https://github.com/jessie-dotson/myAHW16/blob/master/PythonFromRdemo.html).  (Quick plug...  the html output from R markdown is awesome for passing info to folks who don't code.  :)
 
 You may need to change your path within R to make sure it calls your preferred installation of python.  The command to do so is `Sys.setenv(PATH = paste("/Users/jdotson/anaconda/bin", Sys.getenv("PATH"), sep=":"))`     
 
