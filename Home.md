@@ -49,6 +49,8 @@ Tricky bit...  Getting beaker pointed to your language packages.  An example bea
 
 [Here's](https://github.com/jessie-dotson/myAHW16/blob/master/firstbeaker.bkr) a toy beaker notebook example with both python and R code blocks.  (this file doesn't render usefully from git hub, so here's a screen shot...)![](https://github.com/jessie-dotson/myAHW16/blob/master/beaker%20shot.png)
 
+## R Studio
+R Studio has some python / R (and other language) interplay queued up for its next release.  (Currently available in preview.)  See this [post](http://rmarkdown.rstudio.com/authoring_knitr_engines.html).
 
 ## Brief aside
 It's pretty straight forward to have  Jupyter [notebook](https://github.com/jessie-dotson/myAHW16/blob/master/jld%20R%20notebook.ipynb) using an R kernel.  Good instructions on how to install the necessary R bits can be found [here](https://www.continuum.io/blog/developer/jupyter-and-conda-r).
